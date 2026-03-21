@@ -314,8 +314,8 @@ git add .gitattributes
 - Project notebook (repo root): `ferrari_2025_expected_vs_actual.ipynb`   
 - Figures: `outputs/figures/`  
 - Manifest: `outputs/manifest.json`  
-- Medium article (Part 1): []  
-- Medium article (Part 2): []  
+- Medium article (Part 1): https://medium.com/formula-one-forever/ferrari-2025-expected-vs-actual-points-part-1-c04e32c8ea81
+- Medium article (Part 2): https://medium.com/@nahid.nm57/ferrari-2025-expected-vs-actual-points-part-2-9ab1a8974cef
 
 
 ⭐ Hope you find this project as instructive and insightful as I did while building it!
